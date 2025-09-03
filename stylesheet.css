@@ -1,0 +1,77 @@
+/* Mobile first */
+body {
+  font-family: 'Roboto', sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+header {
+background-image: url('foto\ 1\ brug.jpg'); /* Vervang door de gewenste afbeelding */
+  background-size: cover;
+  background-position: center;
+  color: white;
+  text-align: center;
+  height: 300px; /* Verhoog deze waarde voor een grotere header */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+
+}
+
+footer {
+  background-color: black;
+  color: ghostwhite;
+  text-align: center;
+  padding: 1em;
+}
+
+.container {
+  display: flex;
+  flex-direction: column;
+  padding: 1em;
+}
+
+.left {
+  background-color: grey;
+  padding: 1em;
+}
+
+.right {
+  background-color: grey;
+  padding: 1em;
+}
+
+.attractie {
+  margin-bottom: 2em;
+}
+
+article {
+  display: flex;
+  align-items: center;
+  gap: 1em;
+}
+
+article img {
+  width: 100px;
+  height: auto;
+}
+
+/* Media query voor grotere schermen */
+@media (min-width: 768px) {
+  .container {
+    flex-direction: row;
+  }
+
+  .left {
+    flex: 2;
+  }
+
+  .right {
+    flex: 9;
+  }
+
+  article {
+    flex-direction: row;
+  }
+}
